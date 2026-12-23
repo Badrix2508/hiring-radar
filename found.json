@@ -1,6 +1,12 @@
 {
  "jobs": [
   {
+   "c": "PayPal",
+   "t": "PayPal Off Campus 2026 Hiring Fresher For Machine Learning, AI Intern | Bangalore / Chennai",
+   "u": "https://www.fresheroffcampus.com/paypal-off-campus-intern/",
+   "at": "2026-12-23T15:58:55.316824+00:00"
+  },
+  {
    "c": "HP Enterprise (HPE)",
    "t": "HP Enterprise Off Campus 2026 Hiring For Networking Software Engineer | Bangalore",
    "u": "https://www.fresheroffcampus.com/hp-enterprise-recruitment/",
@@ -201,6 +207,7 @@
   "Target India",
   "Lowe's India",
   "Intuit",
+  "SAP Labs",
   "Microsoft",
   "EPAM Systems",
   "Publicis Sapient",
@@ -219,5 +226,5 @@
   "Postman",
   "Sarvam AI"
  ],
- "checked": "2026-12-23T08:52:11.049347+00:00"
+ "checked": "2026-12-23T15:58:55.316824+00:00"
 }
