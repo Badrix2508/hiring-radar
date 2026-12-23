@@ -1,0 +1,26 @@
+name: monitor
+on:
+  schedule: [{cron: '7,37 * * * *'}]
+  workflow_dispatch:
+permissions: {contents: write, pages: write}
+concurrency: monitor
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install requests beautifulsoup4
+      - run: python monitor.py
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+      - run: |
+          git config user.name radar
+          git config user.email radar@users.noreply.github.com
+          git add found.json
+          git commit -m check && git push || true
+      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
+        env:
+          GH_TOKEN: ${{ github.token }}
