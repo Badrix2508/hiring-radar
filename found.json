@@ -1,6 +1,12 @@
 {
  "jobs": [
   {
+   "c": "SAP Labs",
+   "t": "SAP iXp- Analytics Engineering iXp Intern",
+   "u": "https://jobs.sap.com/en/jobs/744000168797789/sap-ixp-analytics-engineering-ixp-intern/",
+   "at": "2026-12-23T21:15:02.326805+00:00"
+  },
+  {
    "c": "PayPal",
    "t": "PayPal Off Campus 2026 Hiring Fresher For Machine Learning, AI Intern | Bangalore / Chennai",
    "u": "https://www.fresheroffcampus.com/paypal-off-campus-intern/",
@@ -152,7 +158,8 @@
   }
  ],
  "reminded": [
-  "Capgemini Exceller closes2026-12-23"
+  "Capgemini Exceller closes2026-12-23",
+  "Capgemini Exceller closes2026-12-24"
  ],
  "blind": [
   "Infosys",
@@ -207,7 +214,6 @@
   "Target India",
   "Lowe's India",
   "Intuit",
-  "SAP Labs",
   "Microsoft",
   "EPAM Systems",
   "Publicis Sapient",
@@ -226,5 +232,5 @@
   "Postman",
   "Sarvam AI"
  ],
- "checked": "2026-12-23T15:58:55.316824+00:00"
+ "checked": "2026-12-23T21:15:02.326805+00:00"
 }
