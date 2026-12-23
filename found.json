@@ -1,6 +1,24 @@
 {
  "jobs": [
   {
+   "c": "HP Enterprise (HPE)",
+   "t": "HP Enterprise Off Campus 2026 Hiring For Networking Software Engineer | Bangalore",
+   "u": "https://www.fresheroffcampus.com/hp-enterprise-recruitment/",
+   "at": "2026-12-23T08:52:11.049347+00:00"
+  },
+  {
+   "c": "Microsoft",
+   "t": "Microsoft Off Campus 2026 Hiring Fresher For Business Program Management Apprentice / Software Engineer Apprenticeship | Gurgaon",
+   "u": "https://www.fresheroffcampus.com/microsoft-recruitment/",
+   "at": "2026-12-23T08:52:11.049347+00:00"
+  },
+  {
+   "c": "Infosys",
+   "t": "Infosys Off Campus 2026 Hiring Fresher For Process Executive | Pune",
+   "u": "https://www.fresheroffcampus.com/infosys-off-campus/",
+   "at": "2026-12-23T08:52:11.049347+00:00"
+  },
+  {
    "c": "Amazon",
    "t": "Logistics Associate, AWS Logistics Services",
    "u": "https://atoz.amazon/jobs/job/10636261",
@@ -145,6 +163,7 @@
   "Genpact",
   "Mphasis",
   "Coforge",
+  "Amazon",
   "Qualcomm",
   "Cisco",
   "Walmart Global Tech",
@@ -200,5 +219,5 @@
   "Postman",
   "Sarvam AI"
  ],
- "checked": "2026-12-23T08:41:31.044094+00:00"
+ "checked": "2026-12-23T08:52:11.049347+00:00"
 }
