@@ -44,6 +44,24 @@ for c in D['companies']:
     for t,u in res:
         if u not in seen:
             seen.add(u); new.append({'c':c['n'],'t':t,'u':u,'at':now.isoformat()})
+# Fresher job sites: catch posts naming any listed company, even if its own site can't be read
+import xml.etree.ElementTree as ET
+def alias(n):
+    if n=='Target India': return n
+    if n.startswith('HP '): return 'HPE|HP Enterprise'
+    return re.escape(re.sub(r" \(.*| Corporation| India| USI| Global Tech| Systems| GBS| Labs| Energy|'s","",n))
+for feed in ['https://offcampusjobs4u.com/feed/','https://www.fresheroffcampus.com/feed/']:
+    try:
+        items=ET.fromstring(get(feed).content).findall('.//item')
+        print(feed,len(items),'posts read')
+    except Exception as e:
+        print('FEED FAILED',feed,e); continue
+    for it in items:
+        t,u,d=(it.findtext(k) or '' for k in ('title','link','description'))
+        if '2027' in t+d and '2026' not in t+d: continue
+        for c in D['companies']:
+            if re.search(rf"(?<!\w)(?:{alias(c['n'])})(?!\w)",t,re.I) and u not in seen:
+                seen.add(u); new.append({'c':c['n'],'t':t,'u':u,'at':now.isoformat()})
 if first:
     send(f"Radar is on. {len(new)} openings already listed. {len(blind)} companies can't be read automatically; see the dashboard.")
 else:
