@@ -1,0 +1,204 @@
+{
+ "jobs": [
+  {
+   "c": "Amazon",
+   "t": "Logistics Associate, AWS Logistics Services",
+   "u": "https://atoz.amazon/jobs/job/10636261",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Amazon",
+   "t": "Logistics Associate, AWS Logistics Services",
+   "u": "https://atoz.amazon/jobs/job/10636260",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Amazon",
+   "t": "Logistics Associate, AWS Logistics Services",
+   "u": "https://atoz.amazon/jobs/job/10636259",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "PayPal",
+   "t": "University Hiring",
+   "u": "https://careers.pypl.com/university-hiring/university-overview/default.aspx",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "PayPal",
+   "t": "Intern Hub",
+   "u": "https://careers.pypl.com/university-hiring/intern-hub/default.aspx",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Societe Generale",
+   "t": "Graduate programmes",
+   "u": "https://careers.societegenerale.com/etudiants-jeunes-diplomes/graduate-programmes",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Syncfusion",
+   "t": ".NET Developer (Fresher) Location: Chennai, India I'm Interested",
+   "u": "https://www.syncfusion.com/careers/dotnet-developer-fresher/",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Syncfusion",
+   "t": "Testing Engineer (Fresher) Location: Chennai, India I'm Interested",
+   "u": "https://www.syncfusion.com/careers/testing-engineer-fresher/",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Stripe",
+   "t": " Credit Risk Operations Associate",
+   "u": "https://stripe.com/jobs/search?gh_jid=8104748",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Stripe",
+   "t": "Fraud Operations Associate (Mandarin Speaking)",
+   "u": "https://stripe.com/jobs/search?gh_jid=8076652",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Stripe",
+   "t": "Operations Associate, Financial Crimes EDD/PEP",
+   "u": "https://stripe.com/jobs/search?gh_jid=8102597",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Stripe",
+   "t": "People Support Associate (Core Ops)",
+   "u": "https://stripe.com/jobs/search?gh_jid=8447255",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Stripe",
+   "t": "People Support Associate (Recruitment Coordination)",
+   "u": "https://stripe.com/jobs/search?gh_jid=8447243",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Stripe",
+   "t": "People Support Associate (Talent Mobility)",
+   "u": "https://stripe.com/jobs/search?gh_jid=8447237",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Stripe",
+   "t": "Product Support Operations Associate, Weekend Shift",
+   "u": "https://stripe.com/jobs/search?gh_jid=7975698",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Adobe",
+   "t": "Explore university opportunities",
+   "u": "https://careers.adobe.com/us/en/university",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "SAP Labs",
+   "t": "Business Associate Consultant - SAP Finance & Controlling",
+   "u": "https://jobs.sap.com/en/jobs/744000168687479/business-associate-consultant-sap-finance-controlling/",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "SAP Labs",
+   "t": "Diploma Student / Intern",
+   "u": "https://jobs.sap.com/en/jobs/744000168686858/diploma-student-intern/",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "CRED",
+   "t": "associate legal counsel",
+   "u": "https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "Groww",
+   "t": "Associate - Enterprise Risk Management",
+   "u": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  },
+  {
+   "c": "BrowserStack",
+   "t": "Test University (Beta)",
+   "u": "https://www.browserstack.com:443/test-university",
+   "at": "2026-12-23T08:41:31.044094+00:00"
+  }
+ ],
+ "reminded": [
+  "Capgemini Exceller closes2026-12-23"
+ ],
+ "blind": [
+  "Infosys",
+  "Capgemini",
+  "Cognizant",
+  "Deloitte USI",
+  "Accenture",
+  "IBM",
+  "HCLTech",
+  "Tech Mahindra",
+  "LTIMindtree",
+  "Wipro",
+  "NTT DATA",
+  "Genpact",
+  "Mphasis",
+  "Coforge",
+  "Qualcomm",
+  "Cisco",
+  "Walmart Global Tech",
+  "HP Enterprise (HPE)",
+  "Bank of America",
+  "Zoho Corporation",
+  "Comcast India",
+  "Chargebee",
+  "Kissflow",
+  "Fiserv",
+  "KLA",
+  "Trimble",
+  "Caterpillar",
+  "Standard Chartered GBS",
+  "L&T",
+  "Hexaware",
+  "Virtusa",
+  "Ramco Systems",
+  "Photon",
+  "Kumaran Systems",
+  "Aspire Systems",
+  "Rocketlane",
+  "SuperOps",
+  "Facilio",
+  "SurveySparrow",
+  "Uniphore",
+  "Mad Street Den",
+  "Oracle",
+  "Google",
+  "Wayfair",
+  "Flipkart",
+  "Myntra",
+  "Siemens",
+  "Volvo Group",
+  "Target India",
+  "Lowe's India",
+  "Intuit",
+  "Microsoft",
+  "EPAM Systems",
+  "Publicis Sapient",
+  "Happiest Minds",
+  "Brillio",
+  "UST",
+  "KPIT",
+  "Juspay",
+  "Zepto",
+  "Blinkit",
+  "Razorpay",
+  "PhonePe",
+  "Swiggy",
+  "Rapido",
+  "Ather Energy",
+  "Postman",
+  "Sarvam AI"
+ ],
+ "checked": "2026-12-23T08:41:31.044094+00:00"
+}
