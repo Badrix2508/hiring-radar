@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Fresher hiring radar</title>
+<meta name="claude:search" content="Off-campus fresher hiring tracker for Bangalore and Chennai. Search companies, see deadline countdowns and record application status. Also called a job application tracker.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fa;--card:#fff;--ink:#14233b;--mute:#566579;--line:#d5deea;--go:#08786a;--warn:#a85b00;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101b2d;--card:#182740;--ink:#e8eef8;--mute:#9fb0c7;--line:#2c3f5e;--go:#4fd0bc;--warn:#ffb454;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101b2d;--card:#182740;--ink:#e8eef8;--mute:#9fb0c7;--line:#2c3f5e;--go:#4fd0bc;--warn:#ffb454;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Barlow,system-ui,sans-serif}main{max-width:820px;margin:auto;padding:16px}
+h1,h2{font-family:'Barlow Condensed',sans-serif;margin:18px 0 8px}h1{font-size:34px}a{color:var(--go)}
+.row{display:flex;flex-wrap:wrap;gap:8px}select,input{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px;max-width:100%}
+.dl{display:grid;grid-template-columns:5.5em 1fr;border-bottom:1px solid var(--line);padding:6px 0}.dl b{color:var(--warn)}
+article{background:var(--card);border-left:4px solid var(--line);padding:10px 12px;margin:8px 0}article.OPEN{border-color:var(--go)}small{color:var(--mute);display:block}</style></head><body><main>
+<h1>Fresher hiring radar</h1><p id="sum"></p><h2>Deadlines</h2><div id="dl"></div>
+<h2>New openings found</h2><div id="new"></div><h2>Companies</h2>
+<div class="row"><input id="q" placeholder="Search company or role" aria-label="Search"><select id="city" aria-label="City"><option value="">Any city<option>Bangalore<option>Chennai</select>
+<select id="st" aria-label="Status"><option value="">Any status<option>OPEN<option>ROLLING<option>MONTHLY<option>UPCOMING</select><select id="mine" aria-label="My progress"></select></div>
+<div id="list"></div><h2>My activity log</h2><div id="log"></div></main>
+<script src="data.js"></script><script>
+const S=['Not applied','Applied','Test','Interview','Offer','Rejected'],$=i=>document.getElementById(i),E=s=>String(s||'').replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+let M={p:{},log:[]},F=[];try{M=JSON.parse(localStorage.radar)||M}catch(e){}
+$('mine').innerHTML='<option value="">Any progress'+S.map(s=>'<option>'+s).join('');
+function draw(){const q=$('q').value.toLowerCase(),c=$('city').value,t=$('st').value,m=$('mine').value;
+const L=DATA.companies.filter(x=>(x.n+x.role).toLowerCase().includes(q)&&(!c||x.city==c||x.city=='Both')&&(!t||x.st==t)&&(!m||(M.p[x.n]||S[0])==m));
+$('list').innerHTML=L.map(x=>`<article class="${x.st}"><b>${E(x.n)}</b> (${x.st.toLowerCase()}, per PDF)<small>${E(x.role)}<br>${E(x.win)}<br>${E(x.ctc)}. Batch: ${E(x.batch)||'check portal'}</small>
+<div class="row"><select data-n="${E(x.n)}" aria-label="Progress">${S.map(s=>`<option ${(M.p[x.n]||S[0])==s?'selected':''}>${s}`).join('')}</select>
+<a target="_blank" rel="noopener" href="${x.url||'https://www.google.com/search?q='+encodeURIComponent(x.n+' careers fresher')}">Careers</a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(x.n+' fresher')}&location=India&f_TPR=r86400">LinkedIn, last 24 h</a></div></article>`).join('')||'<p>No match. Clear a filter.</p>';
+$('sum').textContent=DATA.companies.length+' companies. '+Object.values(M.p).filter(v=>v!=S[0]).length+' in your pipeline.';
+$('log').innerHTML=M.log.map(l=>`<small>${E(l)}</small>`).join('')||'Change a company’s progress to start your record.'}
+$('list').onchange=e=>{const n=e.target.dataset.n;M.p[n]=e.target.value;M.log.unshift(new Date().toLocaleString()+': '+n+', '+e.target.value);try{localStorage.radar=JSON.stringify(M)}catch(x){}draw()};
+['q','city','st','mine'].forEach(i=>$(i).oninput=draw);
+const today=new Date().setHours(0,0,0,0);
+$('dl').innerHTML=DATA.deadlines.map(([n,d])=>[n,d,Math.round((new Date(d+'T00:00')-today)/864e5)]).filter(x=>x[2]>=0).map(([n,d,k])=>`<div class="dl"><b>${k?k+' days':'Today'}</b><span>${E(n)} (${d})</span></div>`).join('')||'No dated deadlines left.';
+draw();
+fetch('found.json',{cache:'no-store'}).then(r=>r.json()).then(f=>{$('new').innerHTML='<small>Last check '+new Date(f.checked).toLocaleString()+'</small>'+f.jobs.slice(0,40).map(j=>`<p><b>${E(j.c)}</b>: <a target="_blank" rel="noopener" href="${E(j.u)}">${E(j.t)}</a><small>seen ${E(j.at.slice(0,10))}</small></p>`).join('')+'<small>Could not read, check by hand: '+E(f.blind.join(', '))+'</small>'}).catch(()=>{$('new').textContent='Live results appear here once the monitor is set up (see its README).'});
+</script></body></html>
