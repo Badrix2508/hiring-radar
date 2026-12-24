@@ -2,6 +2,18 @@
  "jobs": [
   {
    "c": "SAP Labs",
+   "t": "SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud",
+   "u": "https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/",
+   "at": "2026-12-24T08:43:00.367795+00:00"
+  },
+  {
+   "c": "Swiggy",
+   "t": "Swiggy Off Campus 2026 Hiring Fresher For Growth Manager I\u00a0| Tirupati",
+   "u": "https://www.fresheroffcampus.com/swiggy-off-campus-fresher/",
+   "at": "2026-12-24T08:43:00.367795+00:00"
+  },
+  {
+   "c": "SAP Labs",
    "t": "SAP iXp- Analytics Engineering iXp Intern",
    "u": "https://jobs.sap.com/en/jobs/744000168797789/sap-ixp-analytics-engineering-ixp-intern/",
    "at": "2026-12-23T21:15:02.326805+00:00"
@@ -214,7 +226,6 @@
   "Target India",
   "Lowe's India",
   "Intuit",
-  "SAP Labs",
   "Microsoft",
   "EPAM Systems",
   "Publicis Sapient",
@@ -233,5 +244,5 @@
   "Postman",
   "Sarvam AI"
  ],
- "checked": "2026-12-24T01:49:17.302167+00:00"
+ "checked": "2026-12-24T08:43:00.367795+00:00"
 }
