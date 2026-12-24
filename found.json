@@ -2,6 +2,24 @@
  "jobs": [
   {
    "c": "SAP Labs",
+   "t": "SAP Services Account Associate, ID Sales Retail (f/m/d)",
+   "u": "https://jobs.sap.com/en/jobs/744000168872748/sap-services-account-associate-id-sales-retail-fmd/",
+   "at": "2026-12-24T16:22:57.499987+00:00"
+  },
+  {
+   "c": "Accenture",
+   "t": "Accenture Off Campus Hiring Fresher For Technology Architect | Bangalore",
+   "u": "https://www.fresheroffcampus.com/accenture-hiring-associate/",
+   "at": "2026-12-24T16:22:57.499987+00:00"
+  },
+  {
+   "c": "HP Enterprise (HPE)",
+   "t": "HP Enterprise Off Campus 2026 Hiring Fresher For Intern | Bangalore",
+   "u": "https://www.fresheroffcampus.com/hp-enterprise-off-campus/",
+   "at": "2026-12-24T16:22:57.499987+00:00"
+  },
+  {
+   "c": "SAP Labs",
    "t": "SAP iXp intern - SAP iXp China - Application Engineer Intern - CX Commerce Cloud",
    "u": "https://jobs.sap.com/en/jobs/744000168856969/sap-ixp-intern-sap-ixp-china-application-engineer-intern-cx-commerce-cloud/",
    "at": "2026-12-24T08:43:00.367795+00:00"
@@ -244,5 +262,5 @@
   "Postman",
   "Sarvam AI"
  ],
- "checked": "2026-12-24T08:43:00.367795+00:00"
+ "checked": "2026-12-24T16:22:57.499987+00:00"
 }
