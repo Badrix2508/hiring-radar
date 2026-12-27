@@ -1,6 +1,24 @@
 {
  "jobs": [
   {
+   "c": "Stripe",
+   "t": "Fraud Operations Associate SDC",
+   "u": "https://stripe.com/jobs/search?gh_jid=8158943",
+   "at": "2026-12-27T16:55:52.268705+00:00"
+  },
+  {
+   "c": "Virtusa",
+   "t": "Virtusa Off Campus 2026 Hiring Fresher For Software Testing Engineer | Hyderabad",
+   "u": "https://www.fresheroffcampus.com/virtusa-june-off-campus-hiring-fresher-for-associate-engineering-role/",
+   "at": "2026-12-27T16:55:52.268705+00:00"
+  },
+  {
+   "c": "TCS",
+   "t": "TCS iON NQT National Qualifier Test 2026 For Fresher | PAN India",
+   "u": "https://www.fresheroffcampus.com/tcs-ion-nqt-national-qualifier-test-for-fresher-pan-india/",
+   "at": "2026-12-27T16:55:52.268705+00:00"
+  },
+  {
    "c": "Amazon",
    "t": "Amazon Off Campus 2026 Hiring Fresher For Catalog Specialist I | Chennai",
    "u": "https://www.fresheroffcampus.com/amazon-off-campus-fresher/",
@@ -330,5 +348,5 @@
   "Postman",
   "Sarvam AI"
  ],
- "checked": "2026-12-27T10:04:35.927437+00:00"
+ "checked": "2026-12-27T16:55:52.268705+00:00"
 }
