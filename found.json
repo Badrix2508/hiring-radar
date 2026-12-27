@@ -1,6 +1,12 @@
 {
  "jobs": [
   {
+   "c": "Amazon",
+   "t": "Amazon Off Campus 2026 Hiring Fresher For Catalog Specialist I | Chennai",
+   "u": "https://www.fresheroffcampus.com/amazon-off-campus-fresher/",
+   "at": "2026-12-27T10:04:35.927437+00:00"
+  },
+  {
    "c": "NTT DATA",
    "t": "NTT Data Off Campus 2026 Hiring Fresher For Associate Consultant /  Associate Engineer \u2013 AI services | Chennai / Thane",
    "u": "https://www.fresheroffcampus.com/ntt-data-off-campus-2/",
@@ -324,5 +330,5 @@
   "Postman",
   "Sarvam AI"
  ],
- "checked": "2026-12-27T02:50:10.207644+00:00"
+ "checked": "2026-12-27T10:04:35.927437+00:00"
 }
