@@ -1,6 +1,48 @@
 {
  "jobs": [
   {
+   "c": "SAP Labs",
+   "t": "SAP iXp Intern - Topline & Customer Controlling: Financial Planning",
+   "u": "https://jobs.sap.com/en/jobs/744000168686858/sap-ixp-intern-topline-customer-controlling-financial-planning/",
+   "at": "2026-12-28T09:40:37.622298+00:00"
+  },
+  {
+   "c": "Sarvam AI",
+   "t": "Customer Experience Intern Bengaluru Internship On-Site",
+   "u": "https://www.sarvam.ai/careers/jobs/9b015b98-4dc8-4e28-9ea8-15152157a87e",
+   "at": "2026-12-28T09:40:37.622298+00:00"
+  },
+  {
+   "c": "Genpact",
+   "t": "Genpact Recruitment 2026 \u2013 Intern",
+   "u": "https://offcampusjobs4u.com/genpact-recruitment-2026-intern-gurugram/",
+   "at": "2026-12-28T09:40:37.622298+00:00"
+  },
+  {
+   "c": "Wipro",
+   "t": "Wipro Recruitment 2026 \u2013 Service Desk Analyst L1",
+   "u": "https://offcampusjobs4u.com/wipro-recruitment-2026-service-desk-analyst-l1-pune/",
+   "at": "2026-12-28T09:40:37.622298+00:00"
+  },
+  {
+   "c": "Wipro",
+   "t": "Wipro Recruitment 2026 \u2013 Process Associate",
+   "u": "https://offcampusjobs4u.com/wipro-recruitment-2026-process-associate-kolkata-228289/",
+   "at": "2026-12-28T09:40:37.622298+00:00"
+  },
+  {
+   "c": "Societe Generale",
+   "t": "Societe Generale Recruitment 2026 \u2013 Data Scientist",
+   "u": "https://offcampusjobs4u.com/societe-generale-recruitment-2026-data-scientist-bangalore/",
+   "at": "2026-12-28T09:40:37.622298+00:00"
+  },
+  {
+   "c": "Wipro",
+   "t": "Wipro Off Campus 2026 Hiring Fresher For Administrator / Process Associate",
+   "u": "https://www.fresheroffcampus.com/wipro-recruitment/",
+   "at": "2026-12-28T09:40:37.622298+00:00"
+  },
+  {
    "c": "Stripe",
    "t": "Fraud Operations Associate SDC",
    "u": "https://stripe.com/jobs/search?gh_jid=8158943",
@@ -346,8 +388,7 @@
   "Swiggy",
   "Rapido",
   "Ather Energy",
-  "Postman",
-  "Sarvam AI"
+  "Postman"
  ],
- "checked": "2026-12-28T01:38:05.302523+00:00"
+ "checked": "2026-12-28T09:40:37.622298+00:00"
 }
