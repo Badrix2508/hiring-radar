@@ -1,6 +1,12 @@
 {
  "jobs": [
   {
+   "c": "Genpact",
+   "t": "Genpact Off Campus Hiring Fresher For Intern | Gurugram",
+   "u": "https://www.fresheroffcampus.com/genpact-off-campus-2/",
+   "at": "2026-12-29T11:38:55.052655+00:00"
+  },
+  {
    "c": "SAP Labs",
    "t": "SAP iXp Intern - Topline & Customer Controlling: Financial Planning",
    "u": "https://jobs.sap.com/en/jobs/744000168686858/sap-ixp-intern-topline-customer-controlling-financial-planning/",
@@ -392,5 +398,5 @@
   "Ather Energy",
   "Postman"
  ],
- "checked": "2026-12-29T03:36:59.353026+00:00"
+ "checked": "2026-12-29T11:38:55.052655+00:00"
 }
