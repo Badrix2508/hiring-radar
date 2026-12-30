@@ -2,6 +2,24 @@
  "jobs": [
   {
    "c": "SAP Labs",
+   "t": "SAP iXp Intern - Application Lifecycle Management Support Engineer",
+   "u": "https://jobs.sap.com/en/jobs/744000169429939/sap-ixp-intern-application-lifecycle-management-support-engineer/",
+   "at": "2026-12-30T22:25:13.757164+00:00"
+  },
+  {
+   "c": "SAP Labs",
+   "t": "SAP NS2 Associate Observability DevOps Engineer",
+   "u": "https://jobs.sap.com/en/jobs/744000169421081/sap-ns2-associate-observability-devops-engineer/",
+   "at": "2026-12-30T22:25:13.757164+00:00"
+  },
+  {
+   "c": "NTT DATA",
+   "t": "NTT DATA Recruitment 2026 | Technical Service Desk | Coimbatore",
+   "u": "https://offcampusjobs4u.com/ntt-data-recruitment-2026-technical-service-desk-coimbatore/",
+   "at": "2026-12-30T22:25:13.757164+00:00"
+  },
+  {
+   "c": "SAP Labs",
    "t": "Associate Platform Engineering",
    "u": "https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/",
    "at": "2026-12-30T08:33:06.350364+00:00"
@@ -338,7 +356,8 @@
   "Capgemini Exceller closes2026-12-26",
   "Cognizant 3-year grad trainee closes2026-12-28",
   "Cognizant 3-year grad trainee closes2026-12-29",
-  "Cognizant 3-year grad trainee closes2026-12-30"
+  "Cognizant 3-year grad trainee closes2026-12-30",
+  "Cognizant 3-year grad trainee closes2026-12-31"
  ],
  "blind": [
   "Infosys",
@@ -393,7 +412,6 @@
   "Target India",
   "Lowe's India",
   "Intuit",
-  "SAP Labs",
   "Microsoft",
   "EPAM Systems",
   "Publicis Sapient",
@@ -411,5 +429,5 @@
   "Ather Energy",
   "Postman"
  ],
- "checked": "2026-12-30T16:28:37.345631+00:00"
+ "checked": "2026-12-30T22:25:13.757164+00:00"
 }
