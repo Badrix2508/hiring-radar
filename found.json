@@ -1,6 +1,12 @@
 {
  "jobs": [
   {
+   "c": "SAP Labs",
+   "t": "Associate Platform Engineering",
+   "u": "https://jobs.sap.com/en/jobs/744000169358379/associate-platform-engineering/",
+   "at": "2026-12-30T08:33:06.350364+00:00"
+  },
+  {
    "c": "HCLTech",
    "t": "HCLTech Off Campus Hiring Fresher For Graduate Engineer Trainee | Pan India",
    "u": "https://www.fresheroffcampus.com/hcltech-off-campus-hiring/",
@@ -387,7 +393,6 @@
   "Target India",
   "Lowe's India",
   "Intuit",
-  "SAP Labs",
   "Microsoft",
   "EPAM Systems",
   "Publicis Sapient",
@@ -405,5 +410,5 @@
   "Ather Energy",
   "Postman"
  ],
- "checked": "2026-12-30T01:17:40.965830+00:00"
+ "checked": "2026-12-30T08:33:06.350364+00:00"
 }
