@@ -2,6 +2,12 @@
  "jobs": [
   {
    "c": "SAP Labs",
+   "t": "Developer Associate for SAP HANA Cloud Database \u2014 AI-Based Data Integration",
+   "u": "https://jobs.sap.com/en/jobs/744000169508980/developer-associate-for-sap-hana-cloud-database-ai-based-data-integration/",
+   "at": "2026-12-31T10:36:14.152768+00:00"
+  },
+  {
+   "c": "SAP Labs",
    "t": "SAP iXp Intern - Application Lifecycle Management Support Engineer",
    "u": "https://jobs.sap.com/en/jobs/744000169429939/sap-ixp-intern-application-lifecycle-management-support-engineer/",
    "at": "2026-12-30T22:25:13.757164+00:00"
@@ -429,5 +435,5 @@
   "Ather Energy",
   "Postman"
  ],
- "checked": "2026-12-31T02:59:58.463862+00:00"
+ "checked": "2026-12-31T10:36:14.152768+00:00"
 }
